@@ -1,0 +1,25 @@
+{
+  "name": "admnwizard-cli",
+  "version": "1.0.7",
+  "description": "AdmnWizard CLI - AI-powered portfolio generator",
+  "keywords": [
+    "cli",
+    "portfolio",
+    "ai",
+    "website-generator"
+  ],
+  "license": "MIT",
+  "author": "Suresh Kumar Thulasi Ram, AdmnWizard AI LLC, USA",
+  "type": "commonjs",
+  "main": "bin/index.js",
+  "bin": {
+    "admnwizard": "bin/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^8.2.7"
+  },
+  "devDependencies": {}
+}

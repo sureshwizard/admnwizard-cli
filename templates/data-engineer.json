@@ -1,0 +1,28 @@
+{
+  "title": "Data Engineer Portfolio",
+  "name": "Data Engineer",
+  "skills": ["SQL", "Python", "Spark", "ETL"],
+  "projects": [
+    {
+      "title": "ETL Data Pipeline",
+      "description": "Built scalable ETL pipeline using Python and Airflow",
+      "tech": ["Python", "Airflow"],
+      "link": "https://github.com/",
+      "impact": "Processed 1M+ records daily"
+    },
+    {
+      "title": "Data Warehouse System",
+      "description": "Designed star schema and optimized queries",
+      "tech": ["SQL", "Snowflake"],
+      "link": "https://github.com/",
+      "impact": "Improved query performance by 40%"
+    },
+    {
+      "title": "Real-Time Data Streaming",
+      "description": "Implemented real-time data pipeline using Kafka and Spark Streaming",
+      "tech": ["Kafka", "Spark"],
+      "link": "https://github.com/",
+      "impact": "Reduced data latency by 60%"
+    }
+  ]
+}

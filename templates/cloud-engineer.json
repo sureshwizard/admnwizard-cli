@@ -1,0 +1,21 @@
+{
+  "name": "John Cloud",
+  "title": "Cloud Engineer",
+  "skills": ["AWS", "Azure", "Docker", "Kubernetes", "Terraform"],
+  "projects": [
+    {
+      "title": "Cloud Migration Platform",
+      "description": "Migrated on-prem systems to AWS cloud infrastructure.",
+      "tech": ["AWS", "EC2", "S3", "Terraform"],
+      "impact": "Reduced infra cost by 40%",
+      "link": "https://example.com"
+    },
+    {
+      "title": "Kubernetes Deployment System",
+      "description": "Built scalable container orchestration system.",
+      "tech": ["Kubernetes", "Docker", "CI/CD"],
+      "impact": "Handled 1M+ requests/day",
+      "link": "https://example.com"
+    }
+  ]
+}
